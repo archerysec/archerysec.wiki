@@ -1,8 +1,4 @@
-# Getting started
-
-## Installation
-
-## Installing Archery
+## Install Archery
 
 Before installing Archery, you need to make sure you have Python and `pip`
 – the Python package manager – up and running. You can verify if you're already
